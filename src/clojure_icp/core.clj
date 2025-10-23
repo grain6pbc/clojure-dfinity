@@ -279,3 +279,4 @@
   [& {:keys [canister-id]}]
   (str "Canister: " canister-id))
 
+

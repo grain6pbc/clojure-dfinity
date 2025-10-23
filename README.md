@@ -340,3 +340,4 @@ Part of the **Grain PBC** suite of open-source tools for decentralized computing
 **clojure-icp (clojure-dfinity)**  
 *"Bringing ICP to the Clojure ecosystem"* 🌾
 
+

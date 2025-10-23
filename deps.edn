@@ -42,3 +42,4 @@
            :repl {:extra-deps {nrepl/nrepl {:mvn/version "1.0.0"}
                                cider/cider-nrepl {:mvn/version "0.30.0"}}}}}
 
+
